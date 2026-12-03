@@ -4,14 +4,6 @@ Multi-agent AI system that takes a one-line startup idea and autonomously produc
 
 Built as a final-year resume project using fully free/local tooling (no paid APIs or cloud tiers).
 
-## Team
-| Name | Role |
-|---|---|
-| Yeshita | Repo owner · Orchestration (LangGraph) · CEO-agent · Investor-agent |
-| Lakshit | CTO-agent (codegen + self-fix loop) · CFO-agent · Deployment pipeline · `backend/api/` (streaming layer) |
-| Faiza | CMO-agent (market research, GTM, competitor scan) |
-| Sakshi | Pitch-deck builder · Frontend UI · Tests · Docs |
-
 ## Architecture
 
 ```
